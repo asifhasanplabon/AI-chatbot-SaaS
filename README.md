@@ -196,7 +196,7 @@ Add screenshots here to showcase:
 
 **Asif Hasan**
 
-* Email: [mailto:ahplabon36@gmail.com](ahplabon36@gmail.com)
+* Email: [ahplabon36@gmail.com](mailto:ahplabon36@gmail.com)
 * GitHub: [https://github.com/asifhasanplabon](https://github.com/asifhasanplabon)
 * LinkedIn: [https://www.linkedin.com/in/plabon010/](https://www.linkedin.com/in/plabon010/)
 
