@@ -1,6 +1,4 @@
-Here is a professional `README.md` you can copy and paste directly into your project.
 
-````markdown
 # 🤖 AI Chatbot SaaS
 
 A full-stack AI-powered SaaS application that allows users to interact with an intelligent chatbot in real time. Built with React, Express.js, and PostgreSQL, the platform supports authentication, chat history, subscription management, and AI-generated responses using the Gemini API.
